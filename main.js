@@ -1,6 +1,6 @@
 const axios = require("axios");
 
-const API_KEY = "ak_8e33ac5c736df882985d577ee2b84d7857911034ac7e3303";
+const API_KEY = "";
 const BASE_URL = "https://assessment.ksensetech.com/api";
 
 // Helper: parse BP
